@@ -21,6 +21,7 @@ dan bukti visual (`screenshots/`).
 - `11-week-11-performance-optimization/` — optimasi performa, DevTools CPU/memory profiling, const widget, repaint boundary, & lazy loading
 - `12-week-12-testing-quality-assurance/` — pengujian dan jaminan kualitas, unit test, fake repository, widget test, & integration test
 - `13-week-13-ci-cd-automation/` — otomatisasi CI/CD, GitHub Actions pipeline, testing otomatis, build APK/AAB, & artifact upload
+- `14-week-14-deployment-monitoring/` — deployment kandidat beta (AAB), Firebase Crashlytics, Analytics non-sensitif, & release report
 - `notes/` — reflections, learning-journal, resources
 - `portfolio-summary.md` — ringkasan akhir semester
 

@@ -20,7 +20,7 @@ jobs:
     runs-on: ubuntu-latest
     defaults:
       run:
-        working-directory: 13-week-13-ci-cd-automation
+        working-directory: 14-week-14-deployment-monitoring
     steps:
       - name: Checkout Repository
         uses: actions/checkout@v4
@@ -73,8 +73,8 @@ jobs:
         with:
           name: android-builds
           path: |
-            13-week-13-ci-cd-automation/build/app/outputs/flutter-apk/app-release.apk
-            13-week-13-ci-cd-automation/build/app/outputs/bundle/release/app-release.aab
+            14-week-14-deployment-monitoring/build/app/outputs/flutter-apk/app-release.apk
+            14-week-14-deployment-monitoring/build/app/outputs/bundle/release/app-release.aab
           if-no-files-found: error
           retention-days: 7
 
