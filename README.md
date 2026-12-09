@@ -22,6 +22,7 @@ dan bukti visual (`screenshots/`).
 - `12-week-12-testing-quality-assurance/` — pengujian dan jaminan kualitas, unit test, fake repository, widget test, & integration test
 - `13-week-13-ci-cd-automation/` — otomatisasi CI/CD, GitHub Actions pipeline, testing otomatis, build APK/AAB, & artifact upload
 - `14-week-14-deployment-monitoring/` — deployment kandidat beta (AAB), Firebase Crashlytics, Analytics non-sensitif, & release report
+- `15-week-15-secure-mobile-development/` — secure mobile development, OWASP Mobile Top 10, hardening Android/Dio/obfuscation, threat model, & risk register
 - `notes/` — reflections, learning-journal, resources
 - `portfolio-summary.md` — ringkasan akhir semester
 
